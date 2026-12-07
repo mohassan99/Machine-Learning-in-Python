@@ -1,6 +1,6 @@
 # Machine Learning in Python
 
-Twelve notebooks covering classification, regression, dimensionality reduction, clustering, probabilistic models and neural networks, mostly implemented from scratch in NumPy with PyTorch for the CNN work. Notebook outputs are cleared; the rendered HTML links show results where available.
+Thirteen notebooks covering classification, regression, dimensionality reduction, clustering, probabilistic models and neural networks, mostly implemented from scratch in NumPy with PyTorch for the CNN work. Notebook outputs are cleared; the rendered HTML links show results where available.
 
 The `data/` folder holds only small sample files; larger datasets used by some notebooks are not included.
 
@@ -28,6 +28,11 @@ A support vector machine trained with stochastic gradient descent (SGD), updatin
 Multiple linear regression fit from first principles, with residual diagnostics and model evaluation.
 
 [Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W05Regression.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W05Regression.html)
+
+## Regularized Regression with glmnet
+Ridge, Lasso and Elastic Net with 10-fold cross-validated penalty selection using the glmnet library, plus a Box-Cox target transform and Elastic Net logistic regression for credit default.
+
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/GLMnet.ipynb)
 
 ## Dimensionality Reduction
 Principal Component Analysis (PCA) via singular value decomposition (SVD), NIPALS (an iterative method) and Principal Coordinate Analysis.
@@ -65,4 +70,4 @@ CNNs in PyTorch for CIFAR-10 and MNIST image classification.
 [Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/CNN.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W13-CNN.html)
 
 ## Tech Stack
-Python · NumPy · PyTorch · scikit-learn · pandas · Matplotlib · Jupyter
+Python · NumPy · glmnet · PyTorch · scikit-learn · pandas · Matplotlib · Jupyter
