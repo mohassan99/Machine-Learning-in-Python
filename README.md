@@ -35,7 +35,7 @@ Ridge, Lasso and Elastic Net with 10-fold cross-validated penalty selection usin
 [Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/GLMnet.ipynb)
 
 ## Dimensionality Reduction
-Principal Component Analysis (PCA) via singular value decomposition (SVD), NIPALS (an iterative method) and Principal Coordinate Analysis.
+Principal Component Analysis (PCA) via exact singular value decomposition (SVD) and scikit-learn's truncated SVD, plus Principal Coordinate Analysis.
 
 [Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/PCA.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W07-PCA.html)
 
