@@ -17,17 +17,17 @@ A Gaussian Naive Bayes classifier written in NumPy, including handling of missin
 ## Image Classification
 Naive Bayes versus Random Forests on image data, comparing accuracy, speed and interpretability.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W03-ClassifyingImages.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W03-ClassifyingImages.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W03-ClassifyingImages.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W03-ClassifyingImages.html)
 
 ## SVM with Stochastic Gradient Descent
 A support vector machine trained with stochastic gradient descent (SGD), updating on one example at a time so it scales to large data.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W04-SGDSVM.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W04-SGDSVM.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W04-SGDSVM.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W04-SGDSVM.html)
 
 ## Linear Regression
 Multiple linear regression fit from first principles, with residual diagnostics and model evaluation.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W05Regression.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W05Regression.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W05Regression.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W05Regression.html)
 
 ## Regularized Regression with glmnet
 Ridge, Lasso and Elastic Net with 10-fold cross-validated penalty selection using the glmnet library, plus a Box-Cox target transform and Elastic Net logistic regression for credit default.
@@ -37,12 +37,12 @@ Ridge, Lasso and Elastic Net with 10-fold cross-validated penalty selection usin
 ## Dimensionality Reduction
 Principal Component Analysis (PCA) via singular value decomposition (SVD), NIPALS (an iterative method) and Principal Coordinate Analysis.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/PCA.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W07-PCA.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/PCA.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W07-PCA.html)
 
 ## Clustering
 k-means and variants, plus vector quantization.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/Clustering.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W08-Clustering.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/Clustering.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W08-Clustering.html)
 
 ## High-Dimensional Classification
 Classifying 14 daily activities from wrist-worn accelerometer recordings using vector-quantized features.
@@ -62,12 +62,12 @@ A Gaussian mixture model fit by EM to cluster pixel colors and segment images in
 ## Image Denoising with Mean Field Inference
 Mean Field inference on a probabilistic graphical model to restore noisy MNIST digits.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/MeanField.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W12-MeanField.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/MeanField.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W12-MeanField.html)
 
 ## Convolutional Neural Networks
 CNNs in PyTorch for CIFAR-10 and MNIST image classification.
 
-[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/CNN.ipynb) · [Rendered](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/W13-CNN.html)
+[Notebook](https://github.com/mohassan99/Machine-Learning-in-Python/blob/main/CNN.ipynb) · [Rendered](https://mohassan99.github.io/Machine-Learning-in-Python/W13-CNN.html)
 
 ## Tech Stack
 Python · NumPy · glmnet · PyTorch · scikit-learn · pandas · Matplotlib · Jupyter
